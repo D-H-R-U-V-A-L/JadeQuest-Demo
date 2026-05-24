@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.db
+uploads/
+test_data/
+ollama.exe
+ollama-windows-amd64.zip
+.pytest_cache/

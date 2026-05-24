@@ -1,0 +1,11 @@
+Pillow==10.3.0
+Faker==24.1.1
+SQLAlchemy==2.0.29
+easyocr==1.7.1
+opencv-python==4.9.0.80
+pydantic==2.7.1
+fastapi==0.110.1
+uvicorn==0.29.0
+jiwer==3.0.3
+ollama==0.1.8
+python-multipart==0.0.9
